@@ -14,12 +14,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ChefTaco/canvas-word.git",
+    "url": "git+https://github.com/HiveMagnus/canvas-word.git",
     "directory": "packages/codec"
   },
-  "homepage": "https://github.com/ChefTaco/canvas-word/tree/main/packages/codec#readme",
+  "homepage": "https://github.com/HiveMagnus/canvas-word/tree/main/packages/codec#readme",
   "bugs": {
-    "url": "https://github.com/ChefTaco/canvas-word/issues"
+    "url": "https://github.com/HiveMagnus/canvas-word/issues"
   },
   "type": "module",
   "sideEffects": false,

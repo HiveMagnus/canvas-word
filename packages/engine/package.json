@@ -59,7 +59,7 @@
     "test:browser": "vitest run --project browser"
   },
   "devDependencies": {
-    "vite": "8.3.5",
+    "vite": "^8.3.7",
     "vite-plugin-css-injected-by-js": "5.0.3"
   }
 }
